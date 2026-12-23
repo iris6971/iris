@@ -1,0 +1,6 @@
+{
+  "name": "학교 목적사업비 예산운영 대시보드",
+  "description": "학교 목적사업비 편성 예산, 품의(원인행위), 지출결의 및 집행잔액을 브라우저에서 간편하게 관리하는 관리자 대시보드 웹앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
